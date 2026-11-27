@@ -48,7 +48,7 @@ var siteConfig = {
     "enableInfoPopup": false
   },
   "theme": {
-    "primary": "#001972",
+    "primary": "#bf0909",
     "borderRadius": 3,
     "stickyOffset": "0px"
   },
@@ -77,15 +77,15 @@ var siteConfig = {
       "mapTileLocale": "en"
     },
     {
-      "code": "da",
-      "localeCode": "da",
-      "label": "Dansk",
+      "code": "es",
+      "localeCode": "es",
+      "label": "Español",
       "default": false,
       "textDirection": "ltr",
-      "iso3LetterCode": "dan",
-      "cmsLocale": "en-GB",
+      "iso3LetterCode": "esp",
+      "cmsLocale": "es-PE",
       "gbifOrgLocalePrefix": "",
-      "mapTileLocale": "en"
+      "mapTileLocale": "es"
     }
   ],
   "messages": {},
@@ -156,8 +156,8 @@ var siteConfig = {
       "download"
     ],
     "mapSettings": {
-      "lat": 52,
-      "lng": 12,
+      "lat": -9.19,
+      "lng": -75.0152,
       "zoom": 4.911544076366507
     }
   },
