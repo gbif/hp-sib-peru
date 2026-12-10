@@ -2,29 +2,57 @@
 # You should create one of these files for each language you support. E.g. /_data/en/navigation.yml for the english version of the menu
 # Links listed below will be included in your site's navbar (navigation at the top)
 
-- text: Data
+- text: Explorar
   menu: 
-  - text: Occurrences
+  - text: Registros biológicos
     href: /occurrence/search
-  - text: Datasets
+  - text: Conjuntos de datos
     href: /dataset/search
-  - text: Collections
+  - text: Listas de especies
+    href: /wip
+  - text: Colecciones
     href: /collection/search
-  - text: Literature
-    href: /literature/search
-- text: Links
+  - text: Fichas de especies
+    href: /wip
+  - text: Cifras de la biodiversidad
+    href: /wip
+  - text: Visor cartográfico
+    href: /wip
+- text: Publicar
   menu: # Dropdown menu (one level deep only)
-  - text: Base theme demo
-    href: https://hp-base-theme.gbif-staging.org/
-  - text: Other sites using the theme
-    href: https://github.com/gbif/?q=hp-&type=all&language=&sort=
-  - text: "---" # Divider to separate blocks of menu items (at least 3 "-")
-  - text: "Docs" # Title for block of menu items
-  - text: Jekyll documentation
-    href: https://jekyllrb.com/docs/pages/
-  - text: Markdown tutorial
-    href: https://guides.github.com/features/mastering-markdown/
-  - text: YAML tutorial
-    href: https://dev.to/paulasantamaria/introduction-to-yaml-125f
-- text: News
+  - text: Tipos de datos
+    href: /wip
+  - text: Guía de publicación de datos
+    href: /wip
+  - text: Guía de publicación de fichas de especies
+    href: /wip
+- text: Herramientas
+  menu: # Dropdown menu (one level deep only)
+  - text: Herramienta de publicación (IPT)
+    href: /wip
+  - text: Acceso abierto
+    href: /wip
+  - text: Cómo citar
+    href: /wip
+  - text: Calidad de datos
+    href: /wip
+- text: Red SiB Perú
+  menu: # Dropdown menu (one level deep only)
+  - text: Socios publicadores
+    href: /wip
+  - text: Proyectos
+    href: /wip
+  - text: Formación
+    href: /wip
+- text: Noticias
   href: /news/
+- text: Acerca de
+  menu: # Dropdown menu (one level deep only)
+  - text: SiB Perú
+    href: /wip
+  - text: Nodo GBIF Perú
+    href: /wip
+  - text: Preguntas frecuentes
+    href: /wip
+  - text: Términos y condiciones
+    href: /wip

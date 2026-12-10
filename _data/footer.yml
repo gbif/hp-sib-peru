@@ -5,27 +5,27 @@
 
 # Columns (the more you add, the narrower they will be)
 columns:
-  - name: Column example
-    description: | # Can be Markdown and multiline as shown here. 
-      This is an example column. You can add as many as you want.
-      Each column can have a name, an optional description and optional links.
-      You can also enable social icons for a column (e.g. for a "Contact" column).
+  - name: Sobre el estado Peruano
     links:
-    - text: Name of project partner 1
-      href: http://example.com
-    - text: Name of project partner 2
-      href: http://example.com
+    - text: El estado Peruano
+      href: https://www.gob.pe/estado
+    - text: ¿Qué es Gob.pe?
+      href: https://www.gob.pe/1021-que-es-gob-pe
+    - text: Política de privacidad para el manejo de datos en Gob.pe
+      href: https://www.gob.pe/institucion/pcm/informes-publicaciones/698037-politica-de-privacidad-de-gob-pe
 
-  - name: Code
-    description: | # Can be Markdown
-      See `_data/footer.yml` to customize the footer.
+  - name: Directorios nacionales 
+    links:
+    - text: Directorio Nacional de Funcionarios Públicos
+      href: https://www.gob.pe/funcionariospublicos
+    - text: Directorio Nacional de Redes Sociales
+      href: https://www.gob.pe/redessociales
+    - text: Directorio de Establecimientos de Salud
+      href: https://www.gob.pe/establecimientosdesalud
+    - text: Directorio Nacional de Aeropuertos
+      href: https://www.gob.pe/aeropuertosperu
   
-  - name: Contact
-    description: | # Can be Markdown
-      Social icons links defined in `_config.yml`
-      * Street name
-      * 1234 postal code
-      * Country
+  - name: Síguenos
     connectIcons: true # Show social icons (defined in _config.yml)
 
 

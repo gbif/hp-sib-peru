@@ -1,0 +1,58 @@
+# Navigation configuration
+# You should create one of these files for each language you support. E.g. /_data/navigation.yml for the spanish version of the menu
+# Links listed below will be included in your site's navbar (navigation at the top)
+
+- text: Explore
+  menu: 
+  - text: Occurrences
+    href: /occurrence/search
+  - text: Datasets
+    href: /dataset/search
+  - text: Species lists
+    href: /wip
+  - text: Collections
+    href: /collection/search
+  - text: Species profiles
+    href: /wip
+  - text: Biodiversity indicators
+    href: /wip
+  - text: Geographic viewer
+    href: /wip
+- text: Publish
+  menu: # Dropdown menu (one level deep only)
+  - text: Data types
+    href: /wip
+  - text: Data publication guide
+    href: /wip
+  - text: Species profile publication guide
+    href: /wip
+- text: Tools
+  menu: # Dropdown menu (one level deep only)
+  - text: Publication tool (IPT)
+    href: /wip
+  - text: Open access
+    href: /wip
+  - text: How to cite
+    href: /wip
+  - text: Data quality
+    href: /wip
+- text: SiB Peru network
+  menu: # Dropdown menu (one level deep only)
+  - text: Publishers
+    href: /wip
+  - text: Projects
+    href: /wip
+  - text: Training
+    href: /wip
+- text: News
+  href: /news/
+- text: About
+  menu: # Dropdown menu (one level deep only)
+  - text: SiB Peru
+    href: /wip
+  - text: GBIF Peru node
+    href: /wip
+  - text: Frequently asked questions
+    href: /wip
+  - text: Terms and conditions
+    href: /wip
