@@ -1,0 +1,1 @@
+Include in this folder english translations for footer, home compositions, navigation files

@@ -1,21 +1,22 @@
 ---
+lang: en
 lang-ref: home
 layout: home
-title: sib-peru
+title: SiB Peru
 description: Lorem markdownum spatium limes indefessus neque *at* orat aestuat
 background: /assets/images/placeholders/templates/w1600h800.png
 imageLicense: None for this image
 height: 70vh
 cta:
   - text: Occurrences
-    href: /occurrence/search
+    href: /en/occurrence/search
     isPrimary: true
   - text: Datasets
-    href: /dataset/search
-permalink: /
+    href: /en/dataset/search
+permalink: /en
 ---
 
-Edit `/home.md` to change the text.
+Edit `/en/home.md` to change the text.
 
 Lorem markdownum spatium limes indefessus neque *at* orat aestuat, quicquam ne
 flavusque omnibus, virginis socerque sparsos vidimus eundem. Sustinet **ramo

@@ -1,5 +1,5 @@
 # Footer configuration
-# You should create one of these files for each language you support. E.g. /_data/es/footer.yml for the spanish version of the footer
+# You should create one of these files for each language you support. E.g. /_data/en/footer.yml for the english version of the footer
 # Footer content is organized in columns.
 # You can also add a small print license statement at the bottom.
 
