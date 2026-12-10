@@ -95,27 +95,10 @@ var siteConfig = {
       "predicates": [
         {
           "type": "in",
-          "key": "occurrenceStatus",
-          "values": [
-            "PRESENT"
-          ]
-        },
-        {
-          "type": "in",
           "key": "country",
           "values": [
             "PE"
           ]
-        },
-        {
-          "type": "equals",
-          "key": "hasCoordinate",
-          "value": true
-        },
-        {
-          "type": "equals",
-          "key": "hasGeospatialIssue",
-          "value": false
         }
       ]
     },
@@ -168,6 +151,8 @@ var siteConfig = {
     scope: {
       // TODO: you should add a scope here if you need search to be limited to a subset
       // search filters have the format {field: [values]}
+      displayOnNHCPortal: true,
+      country: 'PE',
       active: true
     },
   },
@@ -178,6 +163,7 @@ var siteConfig = {
     scope: {
       // TODO: you should add a scope here if you need search to be limited to a subset
       // search filters have the format {field: [values]}
+      country: 'PE',
       active: true
     }
   },
